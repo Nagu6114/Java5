@@ -1,0 +1,14 @@
+import java.util.*;
+public class Line{
+   public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int x1=sc.nextInt();
+        int y1=sc.nextInt();
+        int x2=sc.nextInt();
+        int y2=sc.nextInt();
+        double x3=(x1+y2)/2.0;
+        double y3=(y1+y2)/2.0;
+        System.out.println(x3+""+y3);
+
+    }
+}
